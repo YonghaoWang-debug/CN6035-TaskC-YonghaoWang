@@ -1,0 +1,7 @@
+id,brand,name,chassis,power_hp,weight_kg,zero_to_100,transmission,licence,price_usd,engine,drive,training,tagline,image
+f296,Ferrari,296 GTB,F171,830,1470,2.9 s,8-speed dual-clutch,National B Circuit Licence,6990,3.0L twin-turbo V6 hybrid,RWD,2-day advanced braking; racing line; telemetry review; licence assessment,Hybrid precision. Instant response.,car_ferrari_296
+f488,Ferrari,488 GTB,F142M,670,1475,3.0 s,7-speed dual-clutch,National B Circuit Licence,5890,3.9L twin-turbo V8,RWD,2-day throttle control; trail braking; high-speed cornering; licence assessment,Turbo torque. Mid-engine balance.,car_ferrari_488
+pgt3,Porsche,911 992.1 GT3 RS,992.1,525,1450,3.2 s,7-speed PDK,National B Circuit Licence,6490,4.0L naturally aspirated flat-six,RWD,2-day aero balance; late braking; racing line; data review,Downforce is a driving tool.,car_porsche_gt3rs
+pturbo,Porsche,911 992.1 Turbo S,992.1,650,1640,2.7 s,8-speed PDK,Advanced Track Certificate,6190,3.8L twin-turbo flat-six,AWD,2-day launch control; AWD rotation; wet handling; telemetry review,All-weather supercar pace.,car_porsche_turbos
+bm4,BMW,M4 Competition xDrive,G82,503,1775,3.5 s,8-speed M Steptronic,Performance Driving Certificate,3990,3.0L twin-turbo inline-six,AWD,1-day braking; drift mode control; racing line; video review,Front engine. Full attack.,car_bmw_m4
+bm2,BMW,M2,G87,473,1754,4.0 s,8-speed M Steptronic,Performance Driving Certificate,3490,3.0L twin-turbo inline-six,RWD,1-day car control; weight transfer; corner exit; video review,Compact chassis. Big attitude.,car_bmw_m2

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_screen">
+
+    <ScrollView android:id="@+id/detailScroll" android:layout_width="0dp" android:layout_height="0dp" android:fillViewport="true" app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toTopOf="@id/bottomNav" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="24dp">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="290dp" android:background="@drawable/bg_dark_card">
+                <ImageButton android:id="@+id/backButton" android:layout_width="48dp" android:layout_height="48dp" android:layout_margin="14dp" android:padding="10dp" android:background="@android:color/transparent" android:src="@drawable/ic_back" android:contentDescription="Back" />
+                <ImageView android:id="@+id/detailImage" android:layout_width="match_parent" android:layout_height="210dp" android:layout_gravity="bottom" android:scaleType="fitCenter" android:contentDescription="Selected car" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="top" android:paddingStart="72dp" android:paddingEnd="20dp" android:paddingTop="20dp" android:orientation="vertical">
+                    <TextView android:id="@+id/detailBrand" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/track_orange" android:textStyle="bold" android:textSize="12sp" android:letterSpacing="0.1" />
+                    <TextView android:id="@+id/detailName" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/track_white" android:textStyle="bold" android:textSize="24sp" />
+                </LinearLayout>
+            </FrameLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="18dp" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MACHINE DATA" android:textStyle="bold" android:textColor="@color/track_black" android:textSize="19sp" />
+                <TextView android:id="@+id/detailSpecs" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_card" android:padding="15dp" android:textColor="@color/track_graphite" android:textSize="15sp" android:lineSpacingExtra="5dp" android:layout_marginTop="8dp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TRAINING PLAN" android:textStyle="bold" android:textColor="@color/track_black" android:textSize="19sp" android:layout_marginTop="18dp" />
+                <TextView android:id="@+id/detailTraining" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_card" android:padding="15dp" android:textColor="@color/track_graphite" android:textSize="15sp" android:lineSpacingExtra="4dp" android:layout_marginTop="8dp" />
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DRIVER INFORMATION" android:textStyle="bold" android:textColor="@color/track_black" android:textSize="19sp" android:layout_marginTop="18dp" />
+                <EditText android:id="@+id/driverName" style="@style/TrackInput" android:hint="Full name" android:inputType="textPersonName" />
+                <EditText android:id="@+id/driverEmail" style="@style/TrackInput" android:hint="Email" android:inputType="textEmailAddress" />
+                <EditText android:id="@+id/driverPhone" style="@style/TrackInput" android:hint="Phone" android:inputType="phone" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Training duration" android:textColor="@color/track_graphite" android:textStyle="bold" android:layout_marginTop="12dp" />
+                <Spinner android:id="@+id/durationSpinner" android:layout_width="match_parent" android:layout_height="52dp" android:background="@drawable/bg_card" android:paddingStart="12dp" android:paddingEnd="12dp" />
+                <EditText android:id="@+id/driverNotes" style="@style/TrackInput" android:hint="Experience, medical note or training goal" android:inputType="textMultiLine" android:minLines="3" android:gravity="top" />
+                <CheckBox android:id="@+id/safetyCheck" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="I confirm I have a valid driving licence and accept track safety rules." android:textColor="@color/track_graphite" android:layout_marginTop="8dp" />
+                <Button android:id="@+id/bookButton" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="12dp" android:background="@drawable/bg_button" android:text="@string/book_now" android:textColor="@color/track_white" android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <include android:id="@+id/bottomNav" layout="@layout/view_bottom_nav" android:layout_width="0dp" android:layout_height="68dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

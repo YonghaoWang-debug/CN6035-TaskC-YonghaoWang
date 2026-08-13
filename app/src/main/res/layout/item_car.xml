@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginStart="6dp"
+    android:layout_marginEnd="6dp"
+    android:layout_marginBottom="8dp"
+    android:background="@drawable/bg_dark_card"
+    android:padding="18dp"
+    android:orientation="vertical">
+
+    <TextView android:id="@+id/carBrand" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/track_orange" android:textStyle="bold" android:letterSpacing="0.1" android:textSize="12sp" />
+    <TextView android:id="@+id/carName" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/track_white" android:textStyle="bold" android:textSize="25sp" />
+    <TextView android:id="@+id/carTagline" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#CDD4DA" android:textSize="13sp" android:layout_marginBottom="5dp" />
+    <ImageView android:id="@+id/carImage" android:layout_width="match_parent" android:layout_height="170dp" android:scaleType="fitCenter" android:adjustViewBounds="true" android:contentDescription="Training car" />
+
+    <GridLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:columnCount="2" android:rowCount="3" android:alignmentMode="alignMargins" android:useDefaultMargins="true">
+        <TextView android:id="@+id/carPower" style="@style/SpecText" />
+        <TextView android:id="@+id/carWeight" style="@style/SpecText" />
+        <TextView android:id="@+id/carZero" style="@style/SpecText" />
+        <TextView android:id="@+id/carGearbox" style="@style/SpecText" />
+        <TextView android:id="@+id/carLicence" style="@style/SpecText" />
+        <TextView android:id="@+id/carPrice" style="@style/SpecText" android:textColor="@color/track_orange" />
+    </GridLayout>
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="TAP CARD FOR TRAINING DETAILS  →" android:textColor="@color/track_white" android:textStyle="bold" android:gravity="end" android:paddingTop="8dp" android:textSize="12sp" />
+</LinearLayout>

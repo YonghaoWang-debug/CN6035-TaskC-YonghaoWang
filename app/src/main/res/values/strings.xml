@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">CN6035-TaskC</string>
+    <string name="home">Home</string>
+    <string name="orders">Orders</string>
+    <string name="book_now">PRE-BOOK TRAINING</string>
+    <string name="cancel_order">CANCEL ORDER</string>
+</resources>

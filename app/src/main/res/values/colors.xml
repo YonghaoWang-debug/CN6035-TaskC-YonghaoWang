@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="track_black">#11151A</color>
+    <color name="track_graphite">#27303A</color>
+    <color name="track_white">#FFFFFF</color>
+    <color name="track_surface">#F3F6F8</color>
+    <color name="track_line">#D8DEE4</color>
+    <color name="track_orange">#FF5A1F</color>
+    <color name="track_orange_dark">#D83E09</color>
+    <color name="track_blue">#006DFF</color>
+    <color name="track_red">#D92525</color>
+    <color name="track_green">#16845B</color>
+</resources>

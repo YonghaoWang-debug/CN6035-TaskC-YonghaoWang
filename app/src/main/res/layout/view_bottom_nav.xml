@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="68dp"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:background="@color/track_white"
+    android:elevation="12dp">
+
+    <LinearLayout
+        android:id="@+id/navHome"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:clickable="true"
+        android:focusable="true">
+        <ImageView android:layout_width="25dp" android:layout_height="25dp" android:src="@drawable/ic_home" android:contentDescription="Home" />
+        <TextView android:id="@+id/navHomeText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/home" android:textColor="@color/track_black" android:textSize="12sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <View android:layout_width="1dp" android:layout_height="32dp" android:background="@color/track_line" />
+
+    <LinearLayout
+        android:id="@+id/navOrders"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:clickable="true"
+        android:focusable="true">
+        <ImageView android:layout_width="25dp" android:layout_height="25dp" android:src="@drawable/ic_orders" android:contentDescription="Orders" />
+        <TextView android:id="@+id/navOrdersText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/orders" android:textColor="@color/track_black" android:textSize="12sp" android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>
